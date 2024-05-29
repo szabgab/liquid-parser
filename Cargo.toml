@@ -1,6 +1,14 @@
 [package]
-name = "parse-liquid"
+name = "liquid-parser"
 version = "0.1.0"
 edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "Parse liquid-like tags in a text"
+keywords = ["text", "parser"]
+categories = ["template-engine"]
+readme = "README.md"
+repository = "https://github.com/szabgab/liquid-parser/"
+#homepage = "https://liquid-parser.code-maven.com/"
+
 
 [dependencies]
