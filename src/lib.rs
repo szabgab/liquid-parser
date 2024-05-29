@@ -7,6 +7,8 @@ struct Curly {
     fields: HashMap<String, String>,
 }
 
+/// let result = parse_curly(text);
+/// Return Option<Curly>
 #[allow(dead_code)]
 fn parse_curly(text: &str) -> Option<Curly> {
     //let mut name = String::new();
